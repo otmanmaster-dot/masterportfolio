@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>النشر والرفع | ماستر تكامل العلوم</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Readex+Pro:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+<h1>ماستر تكامل العلوم الإسلامية والإنسانية</h1>
+<p>المقررات والمحاضرات، وإنتاج الأساتذة العلمي.</p>
+</div></header>
+<nav><div class="wrap">
+<a href="index.html">المواد والمحاضرات</a>
+<a href="articles.html">المقالات</a>
+<a href="books.html">الكتب</a>
+<a href="achievements.html">إنجازات الأساتذة</a>
+<a href="publish.html" aria-current="page">النشر والرفع</a>
+</div></nav>
+<main class="wrap">
+<p id="note" hidden></p>
+<section id="publish"><h2>النشر والرفع</h2>
+<form id="form">
+<p class="muted">خاص بالأساتذة. سجل الدخول إلى حسابك في GitHub، ثم اختر نوع المنشور.</p>
+<label>نوع المنشور<select id="subject"></select></label>
+<label id="titleRow">اسم الأستاذ وعنوان الإنجاز<input id="title" maxlength="100"></label>
+<label id="textRow">تفاصيل الإنجاز<textarea id="details" rows="4"></textarea></label>
+<p id="fileRow">في الصفحة التي ستفتح: اسحب ملف PDF، ثم اضغط Commit changes. اسم الملف هو العنوان الذي سيظهر في الموقع.</p>
+<label id="repoRow" hidden>المستودع (اسم المستخدم/اسم المستودع)<input id="repo" dir="ltr"></label>
+<button id="send">متابعة إلى GitHub</button>
+<p id="status" role="status"></p>
+</form></section>
+</main>
+<footer>ماستر تكامل العلوم الإسلامية والإنسانية</footer>
+<script src="script.js"></script>
+</body>
+</html>
