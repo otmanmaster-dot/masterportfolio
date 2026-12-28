@@ -104,3 +104,7 @@ if (boxes.length) load().catch(e => {
   $("note").hidden = false;
   for (const {ul} of boxes) ul.replaceChildren();
 });
+if (new URLSearchParams(location.search).has("admin")) localStorage.setItem("admin", "1");
+if (!localStorage.getItem("admin")) {
+  document.querySelectorAll('.card button, nav a[href="publish.html"], #publish').forEach(e => e.remove());
+}
